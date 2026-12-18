@@ -1,0 +1,17 @@
+# ==============================================================================
+# DRAGON OFFICIAL STORE BOT - Python Dependencies
+# ==============================================================================
+
+# --- Aiogram (Telegram Bot Framework) ---
+aiogram>=3.0.0
+aiohttp>=3.9.0
+
+# --- Database ---
+# sqlite3 is built into Python (no install needed)
+
+# --- Standard Library ---
+# asyncio, sqlite3, random, logging, time, hmac, hashlib, urllib.parse,
+# datetime, typing — all built-in to Python 3.8+
+
+# --- Optional (for development/production) ---
+python-dotenv>=1.0.0
